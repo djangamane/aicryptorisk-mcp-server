@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.2.0 (unreleased on npm)
+## 1.2.0 (install from GitHub)
 
 - The client no longer reads `SUPABASE_URL` or `SUPABASE_SERVICE_ROLE_KEY`. Key checks, limits and usage
   tracking happen on the API, which already enforced them; the client copy was redundant and asked users
@@ -16,4 +16,4 @@
 
 ## 1.1.1
 
-Last version published to npm from the original application repository.
+Last version published to npm, from the original application repository. It calls aicryptorisk.com, which has lapsed, so it no longer works.

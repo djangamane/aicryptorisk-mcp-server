@@ -1,7 +1,6 @@
 # AI Crypto Risk MCP Server
 
 [![CI](https://github.com/djangamane/aicryptorisk-mcp-server/actions/workflows/ci.yml/badge.svg)](https://github.com/djangamane/aicryptorisk-mcp-server/actions/workflows/ci.yml)
-[![npm](https://img.shields.io/npm/v/@aicryptorisk/mcp-server)](https://www.npmjs.com/package/@aicryptorisk/mcp-server)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 An [MCP](https://modelcontextprotocol.io) server that gives an AI agent a risk check before it trades a token.
@@ -27,6 +26,7 @@ Both tools carry MCP annotations (`readOnlyHint: true`), so clients can run them
 ## Install
 
 Get an API key at <https://montecrypto.vercel.app/api-keys>. Then add the server to your MCP client.
+Install from this repository. The older npm package (`@aicryptorisk/mcp-server` 1.1.1) points at a retired domain and no longer works.
 For Claude Desktop, edit `claude_desktop_config.json`:
 
 ```json
@@ -34,14 +34,14 @@ For Claude Desktop, edit `claude_desktop_config.json`:
   "mcpServers": {
     "aicryptorisk": {
       "command": "npx",
-      "args": ["-y", "@aicryptorisk/mcp-server"],
+      "args": ["-y", "github:djangamane/aicryptorisk-mcp-server"],
       "env": { "AICRYPTORISK_API_KEY": "acr_your_key_here" }
     }
   }
 }
 ```
 
-For Claude Code: `claude mcp add aicryptorisk --env AICRYPTORISK_API_KEY=acr_your_key_here -- npx -y @aicryptorisk/mcp-server`
+For Claude Code: `claude mcp add aicryptorisk --env AICRYPTORISK_API_KEY=acr_your_key_here -- npx -y github:djangamane/aicryptorisk-mcp-server`
 
 | Variable | Required | Purpose |
 | --- | --- | --- |
