@@ -1,0 +1,23 @@
+{
+  "name": "@aicryptorisk/mcp-server",
+  "version": "1.2.0",
+  "description": "MCP server that lets AI agents check a token contract for scam indicators (honeypots, hidden owners, mint and tax traps) before they trade.",
+  "type": "module",
+  "bin": { "aicryptorisk-mcp": "bin/aicryptorisk-mcp.js" },
+  "exports": "./src/server.js",
+  "files": ["bin", "src", "README.md", "LICENSE"],
+  "scripts": {
+    "start": "node bin/aicryptorisk-mcp.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  },
+  "keywords": ["mcp", "model-context-protocol", "crypto", "risk", "scam", "honeypot", "rugpull", "security", "defi", "ai-agents"],
+  "author": "Jason Breckenridge",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/djangamane/aicryptorisk-mcp-server.git" },
+  "homepage": "https://github.com/djangamane/aicryptorisk-mcp-server#readme",
+  "bugs": { "url": "https://github.com/djangamane/aicryptorisk-mcp-server/issues" }
+}
